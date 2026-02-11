@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(ls:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 1 -ShortName \"cli-todo\" -Description \"Phase I: CLI In-Memory Todo App using Python + UV\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(git rev-parse:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 002 -ShortName \"intermediate-features\" \"Phase I: CLI Todo App - Intermediate Level \\(Organization & Usability\\)\")",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1:*)",
+      "Bash(find:*)",
+      "Bash(pytest:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(test:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \".specify/scripts/powershell/create-new-feature.ps1 -Json -Number 003 -ShortName ''advanced-features'' -Description ''Phase I: CLI Todo App - Advanced Level \\(Intelligent Features\\) with recurring tasks and due dates''\")",
+      "Bash(.specify/scripts/bash/create-phr.sh:*)"
+    ]
+  }
+}
